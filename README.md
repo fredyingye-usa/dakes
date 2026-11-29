@@ -64,6 +64,8 @@ graph TD
 ## 2. Mathematical Papers (Riemann Hypothesis, Spectral Flow & Langlands)
 | Date | Type | Title | Permanent Identifier (DOI) |
 | :--- | :--- | :--- | :--- |
+| 2026-11-28 | `Paper` | Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640889.svg)](https://zenodo.org/records/24640889) 
+| 2026-11-27 | `Paper` | Mixed Spectral-Geometric Closure and Exterior Trace Realizations for RH and Dirichlet GRH | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614392.svg)](https://zenodo.org/records/24614392) 
 | 2026-11-21 | `Paper` | A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24441872.svg)](https://zenodo.org/records/24441872) 
 | 2026-11-23 | `Paper` | Exterior spectral comparison and central data in the Birch and Swinnerton-Dyer conjecture for elliptic curves | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24481062.svg)](https://zenodo.org/records/24481062) 
 | 2026-04-24 | `Paper` | Reversal Dual Calculus: Harmonic Regularization in Gravitational Potential and Zeta Function Duality | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19764503.svg)](https://zenodo.org/records/19764503) |
@@ -79,8 +81,10 @@ graph TD
 | 2026-11-02 | `Paper` | Quantitative Ground State Closure for the Weil Operator and Diagonal Hurwitz Reduction of the Riemann Hypothesis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23886960.svg)](https://zenodo.org/records/23886960) |
 | 2026-11-02 | `Paper` | Two Decisive Closure Theorems for a Weil Hurwitz Approach to the Riemann Hypothesis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23887241.svg)](https://zenodo.org/records/23887241) |
 | 2026-11-02 | `Paper` | Four Gate Certification for a Weil Hurwitz Route to the Riemann Hypothesis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23887551.svg)](https://zenodo.org/records/23887551) |
-| 2026-11-21 | `Lean Package` | A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24441765.svg)](https://zenodo.org/records/24441765) 
-| 2026-11-23 | `Lean Package` | Exterior spectral comparison and central data in the Birch and Swinnerton-Dyer conjecture for elliptic curves | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24479382.svg)](https://zenodo.org/records/24479382) 
+| 2026-11-21 | `Lean ` | A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24441765.svg)](https://zenodo.org/records/24441765) 
+| 2026-11-23 | `Lean ` | Exterior spectral comparison and central data in the Birch and Swinnerton-Dyer conjecture for elliptic curves | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24479382.svg)](https://zenodo.org/records/24479382) 
+| 2026-11-27 | `Lean ` | Mixed Spectral-Geometric Closure and Exterior Trace Realizations for RH and Dirichlet GRH | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614196.svg)](https://zenodo.org/records/24614196) 
+| 2026-11-28 | `Lean ` | Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640643.svg)](https://zenodo.org/records/24640643) 
 
 ---
 
