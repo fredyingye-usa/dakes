@@ -85,6 +85,8 @@ graph TD
 | 2026-11-23 | `Lean ` | Exterior spectral comparison and central data in the Birch and Swinnerton-Dyer conjecture for elliptic curves | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24479382.svg)](https://zenodo.org/records/24479382) 
 | 2026-11-27 | `Lean ` | Mixed Spectral-Geometric Closure and Exterior Trace Realizations for RH and Dirichlet GRH | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614196.svg)](https://zenodo.org/records/24614196) 
 | 2026-11-28 | `Lean ` | Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640643.svg)](https://zenodo.org/records/24640643) 
+| 2026-11-30 | `Lean ` | Existence Conditions for the Hilbert–Pólya Systems with Spectral Closure for the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24694036.svg)](https://zenodo.org/records/24694036) 
+| 2026-11-30 | `Paper ` | Existence Conditions for the Hilbert–Pólya Systems with Spectral Closure for the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24694255.svg)](https://zenodo.org/records/24694255) 
 
 ---
 
