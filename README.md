@@ -14,7 +14,7 @@
 
 ---
 
-## 🌐 Holographic & Multimodal Knowledge Matrix (全息理论架构与 AI 交互门户)
+## 🌐 Holographic & Multimodal Knowledge Matrix (全息架构与 AI 门户)
 
 [![Google Notebook](https://img.shields.io/badge/Google_Notebook-Chat_with_DaKES_AI_Knowledge_Base-4285F4?style=for-the-badge&logo=google)](https://notebooklm.link.google/KhplRaniV973)
 [![Audio Overview](https://img.shields.io/badge/Audio_Overview-Listen_to_AI_Deep--Dive_Podcast-EA4335?style=for-the-badge&logo=googlepodcasts)](https://notebooklm.link.google/KhplRaniV973)
@@ -64,8 +64,8 @@ graph TD
 ## 2. Mathematical Papers (Riemann Hypothesis, Spectral Flow & Langlands)
 | Date | Type | Title | Permanent Identifier (DOI) |
 | :--- | :--- | :--- | :--- |
+| 2026-12-05 | `Paper` | Hilbert–Pólya Dynamics and Spectral Closure Criteria for the Dirichlet Generalized Riemann Hypothesis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24882076.svg)](https://zenodo.org/records/24882076) 
 | 2026-11-28 | `Paper` | Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640889.svg)](https://zenodo.org/records/24640889) 
-| 2026-11-27 | `Paper` | Mixed Spectral-Geometric Closure and Exterior Trace Realizations for RH and Dirichlet GRH | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614392.svg)](https://zenodo.org/records/24614392) 
 | 2026-11-21 | `Paper` | A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24441872.svg)](https://zenodo.org/records/24441872) 
 | 2026-11-23 | `Paper` | Exterior spectral comparison and central data in the Birch and Swinnerton-Dyer conjecture for elliptic curves | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24481062.svg)](https://zenodo.org/records/24481062) 
 | 2026-04-24 | `Paper` | Reversal Dual Calculus: Harmonic Regularization in Gravitational Potential and Zeta Function Duality | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19764503.svg)](https://zenodo.org/records/19764503) |
@@ -84,15 +84,20 @@ graph TD
 | 2026-11-21 | `Lean ` | A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24441765.svg)](https://zenodo.org/records/24441765) 
 | 2026-11-23 | `Lean ` | Exterior spectral comparison and central data in the Birch and Swinnerton-Dyer conjecture for elliptic curves | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24479382.svg)](https://zenodo.org/records/24479382) 
 | 2026-11-27 | `Lean ` | Mixed Spectral-Geometric Closure and Exterior Trace Realizations for RH and Dirichlet GRH | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614196.svg)](https://zenodo.org/records/24614196) 
+| 2026-11-27 | `Paper` | Mixed Spectral-Geometric Closure and Exterior Trace Realizations for RH and Dirichlet GRH | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24614392.svg)](https://zenodo.org/records/24614392) 
 | 2026-11-28 | `Lean ` | Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24640643.svg)](https://zenodo.org/records/24640643) 
 | 2026-11-30 | `Lean ` | Existence Conditions for the Hilbert–Pólya Systems with Spectral Closure for the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24694036.svg)](https://zenodo.org/records/24694036) 
 | 2026-11-30 | `Paper ` | Existence Conditions for the Hilbert–Pólya Systems with Spectral Closure for the Riemann and Dirichlet Generalized Riemann Hypotheses | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24694255.svg)](https://zenodo.org/records/24694255) 
+| 2026-12-05 | `Lean` | Hilbert–Pólya Dynamics and Spectral Closure Criteria for the Dirichlet Generalized Riemann Hypothesis | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24881151.svg)](https://zenodo.org/records/24881151) 
 
 ---
 
 ## 3. Physical Papers & Datasets (5D Cl(2,3) SVS-EFT, Vortex Field & Heterocrystals)
 | Date | Type | Title | Permanent Identifier (DOI) |
 | :--- | :--- | :--- | :--- |
+| 2026-11-06 | `Paper` | Positivity and Microcausality in Scalar–Vector–Spinor Effective Field Theory | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24012108.svg)](https://zenodo.org/records/24012108) |
+| 2026-11-06 | `Paper` | Standard Model Embedding and Holonomy Bounds in Scalar–Vector–Spinor Effective Field Theory | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24012782.svg)](https://zenodo.org/records/24012782) |
+| 2026-11-06 | `Paper` | Radion Stabilization and Dark Matter Consistency in Scalar–Vector–Spinor Effective Field Theory | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24013081.svg)](https://zenodo.org/records/24013081) |
 | 2026-04-25 | `Paper` | TimeKK_Zenodo: A Modified Kaluza-Klein Framework for Quantum Gravity via Imaginary Time as a Fifth Dimension | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19764139.svg)](https://zenodo.org/records/19764139) |
 | 2026-04-25 | `Paper` | A Unified Operational Framework for Wave–Particle Duality via Metaplectic Transforms | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19772394.svg)](https://zenodo.org/records/19772394) |
 | 2026-04-28 | `Paper` | A Minimal Scalar-Vector-Spinor Effective Field Theory for Dark-Sector Phenomenology and Modified Cosmological Dynamics | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19855576.svg)](https://zenodo.org/records/19855576) |
@@ -103,9 +108,6 @@ graph TD
 | 2026-07-30 | `Dataset` | Dataset: Theory of heterocrystals | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21702944.svg)](https://zenodo.org/records/21702944) |
 | 2026-08-03 | `Dataset` | Dataset: Heterocrystalline chimeric technology | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21778647.svg)](https://zenodo.org/records/21778647) |
 | 2026-10-22 | `Dataset` | Heterocrystalline chimeric technology -- completed dataset | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23575685.svg)](https://zenodo.org/records/23575685) |
-| 2026-11-06 | `Dataset` | Positivity and Microcausality in Scalar–Vector–Spinor Effective Field Theory | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24012108.svg)](https://zenodo.org/records/24012108) |
-| 2026-11-06 | `Dataset` | Standard Model Embedding and Holonomy Bounds in Scalar–Vector–Spinor Effective Field Theory | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24012782.svg)](https://zenodo.org/records/24012782) |
-| 2026-11-06 | `Dataset` | Radion Stabilization and Dark Matter Consistency in Scalar–Vector–Spinor Effective Field Theory | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24013081.svg)](https://zenodo.org/records/24013081) |
 
 ---
 
@@ -167,6 +169,9 @@ graph TD
   DOI: `10.5281/zenodo.23675315` | URL: [https://zenodo.org/records/23675315](https://zenodo.org/records/23675315)
 
 ### Mathematical papers
+* **2026-12-05:** Hilbert–Pólya Dynamics and Spectral Closure Criteria for the Dirichlet Generalized Riemann Hypothesis — DOI: `10.5281/zenodo.24882076` | URL: [https://zenodo.org/records/248820763](https://zenodo.org/records/24882076) 
+* **2026-11-28:** Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses — DOI: `10.5281/zenodo.24640889` | URL: [https://zenodo.org/records/24640889](https://zenodo.org/records/24640889) 
+* **2026-11-21:** A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses — DOI: `10.5281/zenodo.24441872` | URL: [https://zenodo.org/records/24441872](https://zenodo.org/records/24441872) 
 * **2026-4-24:** Reversal Dual Calculus: Harmonic Regularization in Gravitational Potential and Zeta Function Duality — DOI: `10.5281/zenodo.19764503` | URL: [https://zenodo.org/records/19764503](https://zenodo.org/records/19764503)
 * **2026-6-27:** Spectral Flow and Categorified Index for Higher-Dimensional Prime-Torus Packets over the Scaling Site — DOI: `10.5281/zenodo.20944516` | URL: [https://zenodo.org/records/20944516](https://zenodo.org/records/20944516)
 * **2026-6-27:** From Prime Circles to Fargues-Fontaine Curves: A Conditional Spectral-Flow Framework for Local Arithmetic Langlands — DOI: `10.5281/zenodo.20944785` | URL: [https://zenodo.org/records/20944785](https://zenodo.org/records/20944785)
@@ -182,7 +187,10 @@ graph TD
 * **2026-11-2:** Four Gate Certification for a Weil Hurwitz Route to the Riemann Hypothesis — DOI: `10.5281/zenodo.23887551` | URL: [https://zenodo.org/records/23887551](https://zenodo.org/records/23887551)
 
 ### Physical papers & datasets
-* **2026-4-25:** TimeKK_Zenodo: A Modified Kaluza-Klein Framework for Quantum Gravity via Imaginary Time as a Fifth Dimension — DOI: `10.5281/zenodo.19764139` | URL: [https://zenodo.org/records/19764139](https://zenodo.org/records/19764139)
+* **2026-11-06:** Positivity and Microcausality in Scalar–Vector–Spinor Effective Field Theory — DOI: `10.5281/zenodo.24012108` | URL: [https://zenodo.org/records/24012108](https://zenodo.org/records/24012108)
+* **2026-11-06:** Standard Model Embedding and Holonomy Bounds in Scalar–Vector–Spinor Effective Field Theory — DOI: `10.5281/zenodo.24012782` | URL: [https://zenodo.org/records/24012782](https://zenodo.org/records/24012782) 
+* **2026-11-06:** Radion Stabilization and Dark Matter Consistency in Scalar–Vector–Spinor Effective Field Theory— DOI: `10.5281/zenodo.24013081` | URL: [https://zenodo.org/records/24013081](https://zenodo.org/records/24013081) |
+* **2026-4-25:** A Modified Kaluza-Klein Framework for Quantum Gravity via Imaginary Time as a Fifth Dimension — DOI: `10.5281/zenodo.19764139` | URL: [https://zenodo.org/records/19764139](https://zenodo.org/records/19764139)
 * **2026-4-25:** A Unified Operational Framework for Wave–Particle Duality via Metaplectic Transforms — DOI: `10.5281/zenodo.19772394` | URL: [https://zenodo.org/records/19772394](https://zenodo.org/records/19772394)
 * **2026-4-28:** A Minimal Scalar-Vector-Spinor Effective Field Theory for Dark-Sector Phenomenology and Modified Cosmological Dynamics — DOI: `10.5281/zenodo.19855576` | URL: [https://zenodo.org/records/19855576](https://zenodo.org/records/19855576)
 * **2026-5-1:** A 5D Scalar-Vector-Spinor Effective Field Theory in Cl(2,3): Real-Imaginary Time Co-ordering Energy-Information — DOI: `10.5281/zenodo.19949736` | URL: [https://zenodo.org/records/19949736](https://zenodo.org/records/19949736)
