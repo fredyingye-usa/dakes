@@ -25,7 +25,7 @@
 
 ```mermaid
 graph TD
-    A["<b>Triad Philosophy & Bookics</b><br/>Meta-Theory: Principle (理) · Mind (心) · Instrument (气/器)"]
+    A["<b>Triad Philosophy & Bookics</b><br/>Meta-Theory: Principle (理) · Mind (心) · Instrument (气)"]
     
     B["<b>Mathematics</b><br/>Spectral-Geometric RH & BSD<br/>Weil-Hurwitz 4-Gate Certification"]
     C["<b>Physics & Materials</b><br/>5D Cl(2,3) SVS-EFT Unification<br/>Vortex Field & Heterocrystals (HCT)"]
@@ -49,7 +49,7 @@ graph TD
 ## 1. Key Academic Monographs & Collected Works (学术专著与代表作全集)
 | Date | Field | Monograph Title | Permanent Identifiers | Multimodal Overview (Notebook) |
 | :--- | :---: | :--- | :--- | :--- |
-| 2026-11-01 | `Works` | **Scientific Metrics: towards analytical and quantitative sciences** | [![DOI](https://link.springer.com/book/10.1007/978-981-10-5936-0.svg)](https://link.springer.com/book/10.1007/978-981-10-5936-0)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/YR98mGDiephk) \| [中文](https://notebooklm.link.google/worNRM8tTsrT)</nobr> |
+| 2026-11-01 | `Works` | **Scientific Metrics: towards analytical and quantitative sciences** |[![Springer ISBN](https://img.shields.io/badge/Springer_ISBN-978--981--10--5936--0-00573F.svg)](https://link.springer.com/book/10.1007/978-981-10-5936-0)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/YR98mGDiephk) \| [中文](https://notebooklm.link.google/worNRM8tTsrT)</nobr> |
 | 2026-07-08 | `Math` | **Spectral-Geometric Program of the Riemann and Grand Riemann Hypotheses** | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22060151.svg)]([https://zenodo.org/records/22060151](https://zenodo.org/records/22060151))<br>[![B&N ISBN](https://img.shields.io/badge/B%26N_ISBN-979--8--182--51852--9-00573F.svg)](https://www.barnesandnoble.com/search?q=9798182518529) | <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/5WdOp5NUHPBW) \| [中文](https://notebooklm.link.google/O2PzczEmb4Ke)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/F7M1W0DCJ9QX) \| [中文](https://notebooklm.link.google/wnHA21vB5K87)</nobr> |
 | 2026-07-08 | `Math` | **Spectral-Flow and Geometric-Closure Framework for Hodge Classes: A Conditional Program** | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22770350.svg)](https://zenodo.org/records/22770350)<br>[![B&N ISBN](https://img.shields.io/badge/B%26N_ISBN-979--8--182--51854--3-00573F.svg)](https://www.barnesandnoble.com/search?q=9798182518543) | <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/jP2PVgP23bgk) \| [中文](https://notebooklm.link.google/DkmH3dN7mxNn)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/zYmbLPaBVhmK) \| [中文](https://notebooklm.link.google/ClaxxpdEeeRC)</nobr> |
 | 2026-06-26 | `Phys` | **Scalar-Vector-Spinor Effective Field Theory: A 5D Cl(2,3) Physical Unification** | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23675315.svg)](https://zenodo.org/records/23675315)<br>[![B&N ISBN](https://img.shields.io/badge/B%26N_ISBN-979--8--182--50531--4-00573F.svg)](https://www.barnesandnoble.com/search?q=9798182505314) | <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/Ry1ZdRHVOnYz) \| [中文](https://notebooklm.link.google/k9EmC3KgMbnv)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/sEK1m2AqfS88) \| [中文](https://notebooklm.link.google/TuEQeO8mIwjL)</nobr> |
