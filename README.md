@@ -156,14 +156,16 @@ graph TD
 <summary><b>Click to expand / collapse the plain-text publication list (点击展开/收起纯文本列表)</b></summary>
 
 ### Academic monograph
-* **2026-11-1: Dr. Ye's Collected Representative Works (Total 12 Vols.)**  
-  DOI: `10.5281/zenodo.23886305` | URL: [https://zenodo.org/records/23886305](https://zenodo.org/records/23886305)
+* **2017-08-01: Scientific Metrics: towards analytical and quantitative sciences** Springer ISBN：‘978-981-105936-0’
+  URL: [https://link.springer.com/book/10.1007/978-981-10-5936-0](https://link.springer.com/book/10.1007/978-981-10-5936-0)
 
 ### Mathematical monographs
 * **2026-7-8: Spectral-Geometric Program of the Riemann and Grand Riemann Hypotheses.** B&N Press ISBN: `979-8-182-51852-9`  
   DOI: `10.5281/zenodo.22060151` | URL: [https://zenodo.org/records/22060151](https://zenodo.org/records/22060151)
 * **2026-7-8: Spectral-Flow and Geometric-Closure Framework for Hodge Classes: A Conditional Program.** B&N Press ISBN: `979-8-182-51854-3`  
   DOI: `10.5281/zenodo.22770350` | URL: [https://zenodo.org/records/22770350](https://zenodo.org/records/22770350)
+* **2026-12-13: Hilbert–Pólya Systems and Spectral Closure for the Dirichlet Generalized Riemann Hypothesis.**   
+  DOI: `10.5281/zenodo.25166417` | URL: [https://zenodo.org/records/25166417](https://zenodo.org/records/25166417)
 
 ### Physical monographs
 * **2023-1-16: Vortex Field Theory: New Principles for Approaching Physical Unification.** B&N Press ISBN: `979-8-823-18069-6`  
@@ -172,6 +174,7 @@ graph TD
   DOI: `10.5281/zenodo.23675315` | URL: [https://zenodo.org/records/23675315](https://zenodo.org/records/23675315)
 
 ### Mathematical papers
+* **2026-12-13:** A Complete Spectral Closure of the Dirichlet Generalized Riemann Hypothesis and Explicit Hilbert–Pólya Systems — DOI: `10.5281/zenodo.25156844` | URL: [https://zenodo.org/records/25156844](https://zenodo.org/records/25156844)
 * **2026-12-05:** Hilbert–Pólya Dynamics and Spectral Closure Criteria for the Dirichlet Generalized Riemann Hypothesis — DOI: `10.5281/zenodo.24882076` | URL: [https://zenodo.org/records/248820763](https://zenodo.org/records/24882076) 
 * **2026-11-28:** Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses — DOI: `10.5281/zenodo.24640889` | URL: [https://zenodo.org/records/24640889](https://zenodo.org/records/24640889) 
 * **2026-11-21:** A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses — DOI: `10.5281/zenodo.24441872` | URL: [https://zenodo.org/records/24441872](https://zenodo.org/records/24441872) 
