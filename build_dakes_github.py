@@ -5,7 +5,9 @@ Target Repo: https://github.com/fredyingye-usa/dakes
 Author: Prof. Dr. Fred Y. Ye (叶福翔)
 """
 
+import argparse
 import os
+import sys
 from pathlib import Path
 
 REPO_URL = "https://github.com/fredyingye-usa/dakes"
@@ -154,4 +156,20 @@ authors:
     print("[SUCCESS] Generated README.md, CITATION.cff, references.bib, and disciplinary folders!")
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Legacy DaKES static generator")
+    parser.add_argument(
+        "--force-overwrite",
+        action="store_true",
+        help="Required confirmation flag before overwriting README.md and references.bib (legacy list has 43 of 66 works and omits NotebookLM links).",
+    )
+    args = parser.parse_args()
+    if not args.force_overwrite:
+        print(
+            "REFUSING TO OVERWRITE: build_dakes_github.py embeds the older 43-item PUBLICATIONS list "
+            "and omits 23 newer scholarly works + 38 NotebookLM audio/video links.\n"
+            "Use `python3 build_references.py` to regenerate references.bib from README.md, "
+            "or pass `--force-overwrite` explicitly if you truly intend to overwrite.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
     build_repository()

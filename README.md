@@ -57,9 +57,9 @@ graph TD
 | 2023-01-16 | `Phys` | **Vortex Field Theory: New Principles for Approaching Physical Unification** | [![B&N ISBN](https://img.shields.io/badge/B%26N_ISBN-979--8--823--18069--6-00573F.svg)](https://www.barnesandnoble.com/search?q=9798823180696)<br>[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23675225.svg)](https://zenodo.org/records/23675225) | <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/3Jgk9yQksmkc) \| [CN](https://notebooklm.link.google/YBBdPfvTBxH9)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/C1SUPYDqklDN) \| [CN](https://notebooklm.link.google/VEdYAr7u5zRO)</nobr> |
 | 2026-10-29 | `Phys` | **Heterocrystalline Chimeric Technology** | [![B&N ISBN](https://img.shields.io/badge/B%26N_ISBN-979--8--179--09161--5-00573F.svg)](https://www.barnesandnoble.com/search?q=9798179091615)<br>[![Data](https://zenodo.org/badge/DOI/10.5281/zenodo.23575685.svg)](https://zenodo.org/records/23575685)|<nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/pywaDSSEQRnr) \| [CN](https://notebooklm.link.google/RFb5ag59QQko)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/dmqdm8t2pYkh) \| [CN](https://notebooklm.link.google/QxYYG68SRP4F)</nobr> |
 | 2022-10-10 | `Econ` | **Wealth Expansion Theory under the principle of efficiency-equity equilibrium** | [![IGI ISBN](https://img.shields.io/badge/B%26N_ISBN-978--1--6684--4935--6-00573F.svg)](https://www.igi-global.com/book/wealth-expanding-theory-under-principle/293042)|<nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/yscVfCWQN6HW) \| [CN](https://notebooklm.link.google/Yo706nDjG056)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/6YiTHZlyXnks) \| [CN](https://notebooklm.link.google/KGSTRM4s5hR5)</nobr> |
-| 2026-07-15 | `Econ` | **Knowledge-Capital Evolutionary Growth Theory in Open Market Economies:Towards Grand Synthetic Economics** | [![CSP ISBN]](#)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/hmLPLfDpK3nE) \| [CN](https://notebooklm.link.google/lSq4LiJsFClg)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/pXEkBu7GCQ4H) \| [CN](https://notebooklm.link.google/pNhNb9wTJRyH)</nobr> |
-| 2026-12-11 | `Inf` | **Bookics** | [![CSP ISBN]](#)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/81VghwWEbNSj) \| [CN](https://notebooklm.link.google/qrxKFhb7e6O4)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/KOFNe67xZ3BD) \| [CN](https://notebooklm.link.google/RBYJPTIBwuNJ)</nobr> |
-| 2026-12-11 | `Phil` | **Triad Philosophy** | [![CSP ISBN]](#)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/EbBSXmG3dAN2) \| [CN](https://notebooklm.link.google/SQKOThz0EFQu)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/mECm3E7Y5LQ8) \| [CN](https://notebooklm.link.google/obJifgwlvw5n)</nobr> |
+| 2026-07-15 | `Econ` | **Knowledge-Capital Evolutionary Growth Theory in Open Market Economies:Towards Grand Synthetic Economics** | ![CSP ISBN Forthcoming](https://img.shields.io/badge/CSP_ISBN-forthcoming-6c757d.svg)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/hmLPLfDpK3nE) \| [CN](https://notebooklm.link.google/lSq4LiJsFClg)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/pXEkBu7GCQ4H) \| [CN](https://notebooklm.link.google/pNhNb9wTJRyH)</nobr> |
+| 2026-12-11 | `Inf` | **Bookics** | ![CSP ISBN Forthcoming](https://img.shields.io/badge/CSP_ISBN-forthcoming-6c757d.svg)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/81VghwWEbNSj) \| [CN](https://notebooklm.link.google/qrxKFhb7e6O4)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/KOFNe67xZ3BD) \| [CN](https://notebooklm.link.google/RBYJPTIBwuNJ)</nobr> |
+| 2026-12-11 | `Phil` | **Triad Philosophy** | ![CSP ISBN Forthcoming](https://img.shields.io/badge/CSP_ISBN-forthcoming-6c757d.svg)| <nobr>🎧 **Audio:** [EN](https://notebooklm.link.google/EbBSXmG3dAN2) \| [CN](https://notebooklm.link.google/SQKOThz0EFQu)</nobr><br><nobr>🎬 **Video:** [EN](https://notebooklm.link.google/mECm3E7Y5LQ8) \| [CN](https://notebooklm.link.google/obJifgwlvw5n)</nobr> |
 
 ---
 
@@ -157,7 +157,7 @@ graph TD
 <summary><b>Click to expand / collapse the plain-text publication list (点击展开/收起纯文本列表)</b></summary>
 
 ### Academic monograph
-* **2017-08-01: Scientific Metrics: towards analytical and quantitative sciences** Springer ISBN：‘978-981-105936-0’
+* **2017-08-01: Scientific Metrics: towards analytical and quantitative sciences** Springer ISBN: `978-981-10-5936-0`
   URL: [https://link.springer.com/book/10.1007/978-981-10-5936-0](https://link.springer.com/book/10.1007/978-981-10-5936-0)
 
 ### Mathematical monographs
@@ -176,7 +176,7 @@ graph TD
 
 ### Mathematical papers
 * **2026-12-13:** A Complete Spectral Closure of the Dirichlet Generalized Riemann Hypothesis and Explicit Hilbert–Pólya Systems — DOI: `10.5281/zenodo.25156844` | URL: [https://zenodo.org/records/25156844](https://zenodo.org/records/25156844)
-* **2026-12-05:** Hilbert–Pólya Dynamics and Spectral Closure Criteria for the Dirichlet Generalized Riemann Hypothesis — DOI: `10.5281/zenodo.24882076` | URL: [https://zenodo.org/records/248820763](https://zenodo.org/records/24882076) 
+* **2026-12-05:** Hilbert–Pólya Dynamics and Spectral Closure Criteria for the Dirichlet Generalized Riemann Hypothesis — DOI: `10.5281/zenodo.24882076` | URL: [https://zenodo.org/records/24882076](https://zenodo.org/records/24882076) 
 * **2026-11-28:** Approaching an Independent Spectral-Geometric Proof of the Riemann and Dirichlet Generalized Riemann Hypotheses — DOI: `10.5281/zenodo.24640889` | URL: [https://zenodo.org/records/24640889](https://zenodo.org/records/24640889) 
 * **2026-11-21:** A Mixed Arakelov and Spectral-Geometric Approach to the Riemann and Dirichlet Generalized Riemann Hypotheses — DOI: `10.5281/zenodo.24441872` | URL: [https://zenodo.org/records/24441872](https://zenodo.org/records/24441872) 
 * **2026-4-24:** Reversal Dual Calculus: Harmonic Regularization in Gravitational Potential and Zeta Function Duality — DOI: `10.5281/zenodo.19764503` | URL: [https://zenodo.org/records/19764503](https://zenodo.org/records/19764503)
@@ -232,5 +232,5 @@ graph TD
 ---
 
 ## 7. Citation & Licensing
-* **Citation:** All BibTeX entries are consolidated in [`references.bib`](references.bib). You can also click the **"Cite this repository"** button on the top-right sidebar of this GitHub page.
+* **Citation:** All BibTeX entries are consolidated across all 67 scholarly works in [`references.bib`](references.bib) (`python3 build_references.py --check`). You can also click the **"Cite this repository"** button on the top-right sidebar of this GitHub page.
 * **License:** All texts, monographs, and datasets are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
