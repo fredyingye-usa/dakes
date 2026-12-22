@@ -112,6 +112,10 @@ graph TD
 | 2026-07-30 | `Dataset` | Dataset: Theory of heterocrystals | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21702944.svg)](https://zenodo.org/records/21702944) |
 | 2026-08-03 | `Dataset` | Dataset: Heterocrystalline chimeric technology | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21778647.svg)](https://zenodo.org/records/21778647) |
 | 2026-10-22 | `Dataset` | Heterocrystalline chimeric technology -- completed dataset | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23575685.svg)](https://zenodo.org/records/23575685) |
+| 2026-12-22 | `Dataset` | An Extensible Heterocrystal Framework for Screening Superconductors and Functional Materials
+ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542056.svg)](https://zenodo.org/records/25542056) |
+| 2026-12-22 | `Paper` | An Extensible Heterocrystal Framework for Screening Superconductors and Functional Materials
+ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25544515.svg)](https://zenodo.org/records/25544515) |
 
 ---
 
@@ -207,6 +211,8 @@ graph TD
 * **2026-7-30:** Dataset: Theory of heterocrystals — DOI: `10.5281/zenodo.21702944` | URL: [https://zenodo.org/records/21702944](https://zenodo.org/records/21702944)
 * **2026-8-3:** Dataset: Heterocrystalline chimeric technology — DOI: `10.5281/zenodo.21778647` | URL: [https://zenodo.org/records/21778647](https://zenodo.org/records/21778647)
 * **2026-10-22:** Heterocrystalline chimeric technology -- completed dataset — DOI: `10.5281/zenodo.23575685` | URL: [https://zenodo.org/records/23575685](https://zenodo.org/records/23575685)
+* **2026-12-22:** Dataset: An Extensible Heterocrystal Framework for Screening Superconductors and Functional Materials — DOI: `10.5281/zenodo.25542056` | URL: [https://zenodo.org/records/25542056](https://zenodo.org/records/25542056)
+* **2026-12-22:** An Extensible Heterocrystal Framework for Screening Superconductors and Functional Materials — DOI: `10.5281/zenodo.25544515` | URL: [https://zenodo.org/records/25544515](https://zenodo.org/records/25544515)
 
 ### Biomedical papers & datasets
 * **2026-5-8:** OCT4-MHC Tight Linkage in Mammals: A Comparative Evo-Devo, Immunogenomic, and Topological Framework — DOI: `10.5281/zenodo.20089673` | URL: [https://zenodo.org/records/20089673](https://zenodo.org/records/20089673)
