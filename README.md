@@ -120,6 +120,9 @@ graph TD
 ## 4. Biomedical Papers & Datasets (Multilayer h-Backbones & Spiro-Terpenoid Scaffolds)
 | Date | Type | Title | Permanent Identifier (DOI) |
 | :--- | :--- | :--- | :--- |
+| 2026-12-28 | `Paper` | Trans-scale Synergy Theory: Linking inheritance, cellular organization and evolution through information, energy and physical fields | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25720592.svg)](https://zenodo.org/records/25720592) |
+| 2026-12-28 | `Paper` | Cellular architecture and asymmetric coupling in trans-scale synergy theory: Geometric constraints, regulatory recovery and the loss of phase locking | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25722116.svg)](https://zenodo.org/records/25722116) |
+| 2026-12-23 | `Paper` | Testing a Nuclear–Mitochondrial–Bioelectric Triad in Human Islets and Cortex: A Patch-Seq Study of Diabetes and Epilepsy | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25585177.svg)](https://zenodo.org/records/25585177) |
 | 2026-05-08 | `Paper` | OCT4-MHC Tight Linkage in Mammals: A Comparative Evo-Devo, Immunogenomic, and Topological Framework | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20089673.svg)](https://zenodo.org/records/20089673) |
 | 2026-08-19 | `Paper` | Multilayer h-Backbones Identify KLRB1 as a Stable Immune-Ageing h-Focus across Populations, Tissues and Cell Lineages | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22018570.svg)](https://zenodo.org/records/22018570) |
 | 2026-08-22 | `Paper` | Multiscale h-Foci and CNS-Gated Reversal Identify Riluzole as a Repurposing Candidate in Alzheimer's Disease | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22057218.svg)](https://zenodo.org/records/22057218) |
@@ -129,6 +132,9 @@ graph TD
 | 2026-07-22 | `Dataset` | Dataset: Multiscale h-Foci and CNS-Gated Reversal Identify Riluzole as a Repurposing Candidate in Alzheimer's Disease | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21493971.svg)](https://zenodo.org/records/21493971) |
 | 2026-08-11 | `Dataset` | Dataset: Spiro-Terpenoid Privileged Scaffolds | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21888841.svg)](https://zenodo.org/records/21888841) |
 | 2026-08-17 | `Dataset` | Dataset: Comparator-Dependent Druggability and Safety of Spiro-Terpenoid Scaffolds | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21970731.svg)](https://zenodo.org/records/21970731) |
+| 2026-12-23 | `Dataset` | Testing a Nuclear–Mitochondrial–Bioelectric Triad in Human Islets and Cortex: A Patch-Seq Study of Diabetes and Epilepsy | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25585081.svg)](https://zenodo.org/records/25585081) |
+| 2026-12-28 | `Dataset` | Trans-scale Synergy Theory: Linking inheritance, cellular organization and evolution through information, energy and physical fields | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25719475.svg)](https://zenodo.org/records/25719475) |
+| 2026-12-28 | `Dataset` | Cellular architecture and asymmetric coupling in trans-scale synergy theory: Geometric constraints, regulatory recovery and the loss of phase locking | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25720871.svg)](https://zenodo.org/records/25720871) |
 
 ---
 
@@ -213,6 +219,9 @@ graph TD
 * **2026-12-22:** An Extensible Heterocrystal Framework for Screening Superconductors and Functional Materials — DOI: `10.5281/zenodo.25544515` | URL: [https://zenodo.org/records/25544515](https://zenodo.org/records/25544515)
 
 ### Biomedical papers & datasets
+* **2026-12-28:** Trans-scale Synergy Theory: Linking inheritance, cellular organization and evolution through information, energy and physical fields — DOI: `10.5281/zenodo.25720592` | URL: [https://zenodo.org/records/25720592](https://zenodo.org/records/25720592)
+* **2026-12-28:** Cellular architecture and asymmetric coupling in trans-scale synergy theory: Geometric constraints, regulatory recovery and the loss of phase locking — DOI: `10.5281/zenodo.25722116` | URL: [https://zenodo.org/records/25722116](https://zenodo.org/records/25722116)
+* **2026-12-23:** Testing a Nuclear–Mitochondrial–Bioelectric Triad in Human Islets and Cortex: A Patch-Seq Study of Diabetes and Epilepsy — DOI: `10.5281/zenodo.25585177` | URL: [https://zenodo.org/records/25585177](https://zenodo.org/records/25585177)
 * **2026-5-8:** OCT4-MHC Tight Linkage in Mammals: A Comparative Evo-Devo, Immunogenomic, and Topological Framework — DOI: `10.5281/zenodo.20089673` | URL: [https://zenodo.org/records/20089673](https://zenodo.org/records/20089673)
 * **2026-8-19:** Multilayer h-Backbones Identify KLRB1 as a Stable Immune-Ageing h-Focus across Populations, Tissues and Cell Lineages — DOI: `10.5281/zenodo.22018570` | URL: [https://zenodo.org/records/22018570](https://zenodo.org/records/22018570)
 * **2026-8-22:** Multiscale h-Foci and CNS-Gated Reversal Identify Riluzole as a Repurposing Candidate in Alzheimer's Disease — DOI: `10.5281/zenodo.22057218` | URL: [https://zenodo.org/records/22057218](https://zenodo.org/records/22057218)
@@ -222,6 +231,9 @@ graph TD
 * **2026-7-22:** Dataset: Multiscale h-Foci and CNS-Gated Reversal Identify Riluzole as a Repurposing Candidate in Alzheimer's Disease — DOI: `10.5281/zenodo.21493971` | URL: [https://zenodo.org/records/21493971](https://zenodo.org/records/21493971)
 * **2026-8-11:** Dataset: Spiro-Terpenoid Privileged Scaffolds — DOI: `10.5281/zenodo.21888841` | URL: [https://zenodo.org/records/21888841](https://zenodo.org/records/21888841)
 * **2026-8-17:** Dataset: Comparator-Dependent Druggability and Safety of Spiro-Terpenoid Scaffolds — DOI: `10.5281/zenodo.21970731` | URL: [https://zenodo.org/records/21970731](https://zenodo.org/records/21970731)
+* **2026-12-23:** Dataset: Testing a Nuclear–Mitochondrial–Bioelectric Triad in Human Islets and Cortex: A Patch-Seq Study of Diabetes and Epilepsy — DOI: `10.5281/zenodo.25585081` | URL: [https://zenodo.org/records/25585081](https://zenodo.org/records/25585081)
+* * * **2026-12-28:** Dataset: Trans-scale Synergy Theory: Linking inheritance, cellular organization and evolution through information, energy and physical fields — DOI: `10.5281/zenodo.25719475` | URL: [https://zenodo.org/records/25719475](https://zenodo.org/records/25719475)
+* **2026-12-28:** Dataset: Cellular architecture and asymmetric coupling in trans-scale synergy theory: Geometric constraints, regulatory recovery and the loss of phase locking — DOI: `10.5281/zenodo.25720871` | URL: [https://zenodo.org/records/25720871](https://zenodo.org/records/25720871)
 
 ### Economic & Philosophical papers (SSRN)
 * **2026-5-2:** Market-Driven Growth with Knowledge and Capital as Twin Propellants: Integrating Melitz-Finance Micro-foundations and Ramsey Optimal Policy — DOI: `10.2139/ssrn.6697998` | URL: [https://ssrn.com/abstract=6697998](https://ssrn.com/abstract=6697998)
